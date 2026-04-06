@@ -185,10 +185,10 @@ function Transactions() {
         />
 
         <div className="flex flex-col sm:flex-row gap-2 col-span-1 sm:col-span-2 md:col-span-3">
-          <button className="w-full sm:w-auto bg-green-600 text-white px-4 py-2 rounded">
+          <button className="w-full sm:w-auto bg-green-600 text-white px-4 py-2 rounded" onClick={exportCSV}>
             Export CSV
           </button>
-          <button className="w-full sm:w-auto bg-blue-600 text-white px-4 py-2 rounded">
+          <button className="w-full sm:w-auto bg-blue-600 text-white px-4 py-2 rounded" onClick={exportJSON}>
             Export JSON
           </button>
         </div>
